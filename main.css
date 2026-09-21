@@ -31,6 +31,10 @@ body {
     box-shadow: 0 5px 35px 0 rgba(241, 218, 178, 0.121);
 }   
 
+#title:hover { 
+    transform: stretch(5px 5px 5px);
+}
+
 #nav-container{
     display: flex; 
     flex-direction: row;
